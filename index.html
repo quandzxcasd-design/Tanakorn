@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หน้าแรก - Lampang Scenic Eats</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="content-wrapper">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">🏔️ Lampang Eats</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" href="index.html">หน้าแรก</a></li>
+                        <li class="nav-item"><a class="nav-link" href="restaurants.html">10 ร้านวิวสวย</a></li>
+                        <li class="nav-item"><a class="nav-link" href="menu.html">เมนูแนะนำ</a></li>
+                        <li class="nav-item"><a class="nav-link" href="calculator.html">คำนวณเงิน</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">ติดต่อเรา</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <div class="hero-section text-center">
+            <div class="container">
+                <h1 class="display-4 fw-bold">10 ร้านอาหารวิวสวย เมืองลำปาง</h1>
+                <p class="lead">สัมผัสบรรยากาศสุดฟิน พร้อมระบบสุ่มร้านอาหารที่คุณต้องลองวันนี้!</p>
+            </div>
+        </div>
+
+        <div class="container my-5">
+            <div class="row justify-content-center">
+                <div class="col-md-8 text-center">
+                    <div class="card p-4 shadow card-hover">
+                        <h3>🎲 ไม่รู้จะไปไหนดี? ให้เราช่วยสุ่ม!</h3>
+                        <p class="text-muted">กดปุ่มด้านล่างเพื่อสุ่มร้านอาหารวิวสวยพร้อมเมนูเด็ดทันที</p>
+                        <div>
+                            <button onclick="getRandomRestaurantAndMenu()" class="btn btn-custom btn-lg px-4">สุ่มร้านและเมนูเลย!</button>
+                        </div>
+                        <div id="randomResult"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-0">© 2026 Lampang Scenic Eats | <span id="clockDisplay"></span></p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
